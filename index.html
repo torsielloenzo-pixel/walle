@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un coup de patte pour Walle</title>
+<meta name="description" content="À 7 mois, Walle a besoin de soins vétérinaires. Découvrez son histoire et partagez-la pour aider sa famille.">
+<meta property="og:title" content="Un coup de patte pour Walle">
+<meta property="og:description" content="J’ai 7 mois et encore tant de choses à découvrir. Un partage peut aider ma famille à financer mes soins.">
+<meta property="og:image" content="https://torsielloenzo-pixel.github.io/walle/media/canape.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="page.js"></script>
+<body id="haut">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="paw" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="11" cy="7" rx="3.6" ry="5"/><ellipse cx="21" cy="7" rx="3.6" ry="5"/><ellipse cx="4.5" cy="15" rx="3.4" ry="4.6" transform="rotate(-22 4.5 15)"/><ellipse cx="27.5" cy="15" rx="3.4" ry="4.6" transform="rotate(22 27.5 15)"/><path d="M7 22Q16 6 25 22C29 29 23 32 18 29Q16 28 14 29C9 32 3 29 7 22"/></symbol>
+<symbol id="share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="5" cy="12" r="3"/><path d="M8 11l7-4M8 13l7 4"/></symbol>
+<symbol id="heart" viewBox="0 0 60 60"><path d="M25 51C-14 18 13 -7 26 21C43 -13 82 10 25 51Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></symbol>
+</svg>
+<header><nav>
+<a class="logo" href="#haut"><svg><use href="#paw"/></svg>Pour Walle</a>
+<a class="navlink" href="#histoire">Mon histoire</a><a class="navlink" href="#aide">Comment m’aider ?</a>
+<button class="outline" data-share><svg><use href="#share"/></svg>Partager</button>
+</nav></header>
+<main>
+<section class="hero wrap">
+<div class="intro">
+<div class="tag"><svg><use href="#paw"/></svg>Cagnotte solidaire</div>
+<h1>Un coup de patte<br>pour <em>Walle<svg viewBox="0 0 190 17" preserveAspectRatio="none"><path d="M3 14Q80 -2 185 8Q79 5 5 16" fill="currentColor"/></svg></em> <svg class="heart"><use href="#heart"/></svg></h1>
+<p>Bonjour, moi c’est Walle. J’ai seulement <strong>7 mois</strong> et j’ai besoin de votre aide pour que maman et papa puissent payer mes soins vétérinaires.</p>
+<div class="actions"><button data-share><svg><use href="#share"/></svg>Partager mon histoire</button><a href="#histoire">Lire mon histoire ↓</a></div>
+</div>
+<div class="album" role="region" aria-label="Photos et vidéos de Walle">
+<svg class="rays" viewBox="0 0 60 65" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M6 4L3 25M36 13L16 36M54 46L28 50"/></svg>
+<button id="open" aria-label="Lire la vidéo de Walle au soleil"><img src="media/soleil.webp" alt="Walle regarde l’objectif depuis son tiroir ensoleillé"><span id="play">▶</span></button>
+<div class="thumbs">
+<button aria-label="Vidéo au soleil" aria-pressed="true" data-video="6"><img src="media/soleil.webp" alt="Walle au soleil">▶</button>
+<button aria-label="Photo sur le canapé"><img src="media/canape.webp" alt="Walle sur le canapé"></button>
+<button aria-label="Photo sous la couverture"><img src="media/couverture.webp" alt="Walle sous sa couverture"></button>
+<button aria-label="Vidéo de la sieste" data-video="b"><img src="media/repos.webp" alt="Walle à l’heure de la sieste">▶</button>
+</div></div>
+</section>
+<section id="histoire"><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0 22C340 106 940 -53 1440 28V60H0Z"/></svg>
+<div class="wrap story">
+<figure><img src="media/couverture.webp" alt="Walle blotti dans sa couverture à motifs de pattes"><figcaption>Moi, bien au chaud <svg><use href="#heart"/></svg></figcaption></figure>
+<article><h2>Mon histoire</h2>
+<p>Je suis encore tout petit. J’ai plein de choses à découvrir, des jouets avec lesquels jouer, des câlins à recevoir et surtout beaucoup d’amour à donner à maman et papa.</p>
+<p>Mais aujourd’hui, je suis malade. Les vétérinaires m’ont diagnostiqué <strong>une tachycardie et un œdème</strong>. J’ai besoin de soins qui coûtent cher.</p>
+<p>Maman et papa sont très inquiets pour moi. Ils font tout leur possible pour me donner les meilleures chances de guérir, mais les frais vétérinaires deviennent difficiles à assumer.</p>
+<blockquote>« J’ai seulement 7 mois… J’aimerais tellement continuer à grandir, jouer, ronronner et profiter de ma famille. »</blockquote>
+</article></div></section>
+<section id="aide"><svg class="heart"><use href="#heart"/></svg>
+<h2>Comment m’aider ?</h2>
+<p id="info">Ma famille prépare une cagnotte pour mes soins vétérinaires. En attendant son ouverture, vous pouvez déjà partager mon histoire avec vos proches.</p>
+<div class="actions"><a id="don" hidden>Faire un don</a><button data-share><svg><use href="#share"/></svg>Partager mon histoire</button></div>
+<p>Merci d’avoir pris le temps de me lire. Chaque patte tendue compte.</p>
+<i>De tout mon petit cœur, Walle</i> <svg class="sign"><use href="#paw"/></svg>
+</section></main>
+<dialog id="viewer" aria-label="Album de Walle"><form method="dialog"><button aria-label="Fermer">×</button></form></dialog>
+<dialog id="links" aria-label="Partager mon histoire"><form method="dialog"><button aria-label="Fermer">×</button></form>
+<h2>Partager mon histoire</h2><input readonly aria-label="Lien de la page"><button id="copy">Copier le lien</button><p role="status"></p></dialog>
+</body></html>
