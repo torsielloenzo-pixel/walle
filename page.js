@@ -13,6 +13,7 @@ for (const thumb of thumbs) {
     cover.querySelector("img").replaceWith(current.firstElementChild.cloneNode());
     select("#play").hidden = !current.dataset.video;
     cover.setAttribute("aria-label", "Ouvrir — " + current.getAttribute("aria-label"));
+    if (current.dataset.video) cover.click();
   };
 }
 cover.onclick = () => {
