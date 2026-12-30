@@ -1,13 +1,4 @@
-// Insérer ici le lien public HTTPS de la cagnotte dès son ouverture.
-const cagnotte = "";
 const select = s => document.querySelector(s);
-if (cagnotte.startsWith("https://")) {
-  const don = select("#don");
-  don.href = cagnotte;
-  don.hidden = false;
-  select("#aide [data-share]").classList.add("outline");
-  select("#info").textContent = "La cagnotte aide maman et papa à régler mes frais vétérinaires. Même un petit don compte. Si vous ne pouvez pas donner, partager mon histoire serait déjà une aide énorme.";
-}
 
 const viewer = select("#viewer");
 const cover = select("#open");
